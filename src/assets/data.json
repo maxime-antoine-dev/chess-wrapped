@@ -1,0 +1,878 @@
+{
+  "meta": {
+    "username": "maxime_chess_fr",
+    "year": 2025,
+    "generatedAt": "2026-01-26T18:39:37.587Z",
+    "totals": {
+      "totalGames": 2534,
+      "activeDays": 201,
+      "avgGamesPerActiveDay": 12.606965174129353,
+      "secondsPlayed": 1097545,
+      "secondsPlayedByTimeClass": {
+        "bullet": 68295,
+        "blitz": 309471,
+        "rapid": 719779
+      },
+      "gamesWithAccuracy": 890,
+      "accuracyAvg": 79.68619101123592,
+      "accuracyMax": 100
+    }
+  },
+  "timeline": {
+    "gamesPerMonth": [
+      {
+        "month": "01",
+        "games": 139
+      },
+      {
+        "month": "02",
+        "games": 130
+      },
+      {
+        "month": "03",
+        "games": 313
+      },
+      {
+        "month": "04",
+        "games": 494
+      },
+      {
+        "month": "05",
+        "games": 234
+      },
+      {
+        "month": "06",
+        "games": 119
+      },
+      {
+        "month": "07",
+        "games": 125
+      },
+      {
+        "month": "08",
+        "games": 197
+      },
+      {
+        "month": "09",
+        "games": 217
+      },
+      {
+        "month": "10",
+        "games": 526
+      },
+      {
+        "month": "11",
+        "games": 38
+      },
+      {
+        "month": "12",
+        "games": 2
+      }
+    ],
+    "ratingMonthlyAvg": {
+      "bullet": [
+        {
+          "month": "01",
+          "avgRating": null
+        },
+        {
+          "month": "02",
+          "avgRating": null
+        },
+        {
+          "month": "03",
+          "avgRating": 1650.7761194029852
+        },
+        {
+          "month": "04",
+          "avgRating": 1633.6016949152543
+        },
+        {
+          "month": "05",
+          "avgRating": 1655.0375
+        },
+        {
+          "month": "06",
+          "avgRating": null
+        },
+        {
+          "month": "07",
+          "avgRating": null
+        },
+        {
+          "month": "08",
+          "avgRating": null
+        },
+        {
+          "month": "09",
+          "avgRating": 1650
+        },
+        {
+          "month": "10",
+          "avgRating": 1628.8495575221239
+        },
+        {
+          "month": "11",
+          "avgRating": null
+        },
+        {
+          "month": "12",
+          "avgRating": null
+        }
+      ],
+      "blitz": [
+        {
+          "month": "01",
+          "avgRating": 1423.7241379310344
+        },
+        {
+          "month": "02",
+          "avgRating": 1412.8235294117646
+        },
+        {
+          "month": "03",
+          "avgRating": 1416.7434210526317
+        },
+        {
+          "month": "04",
+          "avgRating": 1494.274111675127
+        },
+        {
+          "month": "05",
+          "avgRating": 1553.611111111111
+        },
+        {
+          "month": "06",
+          "avgRating": null
+        },
+        {
+          "month": "07",
+          "avgRating": 1625
+        },
+        {
+          "month": "08",
+          "avgRating": 1649.5862068965516
+        },
+        {
+          "month": "09",
+          "avgRating": 1637.5673076923076
+        },
+        {
+          "month": "10",
+          "avgRating": 1714.160621761658
+        },
+        {
+          "month": "11",
+          "avgRating": null
+        },
+        {
+          "month": "12",
+          "avgRating": null
+        }
+      ],
+      "rapid": [
+        {
+          "month": "01",
+          "avgRating": 1697.9506172839506
+        },
+        {
+          "month": "02",
+          "avgRating": 1806.375
+        },
+        {
+          "month": "03",
+          "avgRating": 1759.5212765957447
+        },
+        {
+          "month": "04",
+          "avgRating": 1866.704918032787
+        },
+        {
+          "month": "05",
+          "avgRating": 1944.0514705882354
+        },
+        {
+          "month": "06",
+          "avgRating": 1953.4621848739496
+        },
+        {
+          "month": "07",
+          "avgRating": 1943.7083333333333
+        },
+        {
+          "month": "08",
+          "avgRating": 2014.1304347826087
+        },
+        {
+          "month": "09",
+          "avgRating": 2028.2342342342342
+        },
+        {
+          "month": "10",
+          "avgRating": 2064.8317757009345
+        },
+        {
+          "month": "11",
+          "avgRating": 1993.0526315789473
+        },
+        {
+          "month": "12",
+          "avgRating": 2007
+        }
+      ]
+    }
+  },
+  "formats": {
+    "timeClassCounts": {
+      "bullet": 611,
+      "blitz": 983,
+      "rapid": 940
+    },
+    "favoriteTimeClass": "blitz"
+  },
+  "habits": {
+    "gamesByHourLocal": [
+      {
+        "hour": 0,
+        "games": 23
+      },
+      {
+        "hour": 1,
+        "games": 3
+      },
+      {
+        "hour": 2,
+        "games": 0
+      },
+      {
+        "hour": 3,
+        "games": 0
+      },
+      {
+        "hour": 4,
+        "games": 0
+      },
+      {
+        "hour": 5,
+        "games": 0
+      },
+      {
+        "hour": 6,
+        "games": 0
+      },
+      {
+        "hour": 7,
+        "games": 18
+      },
+      {
+        "hour": 8,
+        "games": 124
+      },
+      {
+        "hour": 9,
+        "games": 206
+      },
+      {
+        "hour": 10,
+        "games": 253
+      },
+      {
+        "hour": 11,
+        "games": 240
+      },
+      {
+        "hour": 12,
+        "games": 178
+      },
+      {
+        "hour": 13,
+        "games": 121
+      },
+      {
+        "hour": 14,
+        "games": 255
+      },
+      {
+        "hour": 15,
+        "games": 182
+      },
+      {
+        "hour": 16,
+        "games": 187
+      },
+      {
+        "hour": 17,
+        "games": 229
+      },
+      {
+        "hour": 18,
+        "games": 204
+      },
+      {
+        "hour": 19,
+        "games": 131
+      },
+      {
+        "hour": 20,
+        "games": 90
+      },
+      {
+        "hour": 21,
+        "games": 62
+      },
+      {
+        "hour": 22,
+        "games": 12
+      },
+      {
+        "hour": 23,
+        "games": 16
+      }
+    ],
+    "gamesByWeekdayMon0": [
+      {
+        "weekday": 0,
+        "games": 222
+      },
+      {
+        "weekday": 1,
+        "games": 222
+      },
+      {
+        "weekday": 2,
+        "games": 420
+      },
+      {
+        "weekday": 3,
+        "games": 464
+      },
+      {
+        "weekday": 4,
+        "games": 237
+      },
+      {
+        "weekday": 5,
+        "games": 385
+      },
+      {
+        "weekday": 6,
+        "games": 584
+      }
+    ]
+  },
+  "results": {
+    "overall": {
+      "wdl": {
+        "win": 1215,
+        "loss": 1169,
+        "draw": 150
+      },
+      "winRate": 0.47947908445146015
+    },
+    "byTimeClass": {
+      "bullet": {
+        "wdl": {
+          "win": 292,
+          "loss": 299,
+          "draw": 20
+        },
+        "winRate": 0.4779050736497545,
+        "games": 611
+      },
+      "blitz": {
+        "wdl": {
+          "win": 476,
+          "loss": 460,
+          "draw": 47
+        },
+        "winRate": 0.4842319430315361,
+        "games": 983
+      },
+      "rapid": {
+        "wdl": {
+          "win": 447,
+          "loss": 410,
+          "draw": 83
+        },
+        "winRate": 0.475531914893617,
+        "games": 940
+      }
+    },
+    "byColor": {
+      "white": {
+        "wdl": {
+          "win": 623,
+          "loss": 574,
+          "draw": 78
+        },
+        "winRate": 0.4886274509803922
+      },
+      "black": {
+        "wdl": {
+          "win": 592,
+          "loss": 595,
+          "draw": 72
+        },
+        "winRate": 0.47021445591739475
+      }
+    },
+    "terminations": [
+      {
+        "type": "win",
+        "count": 1215
+      },
+      {
+        "type": "resigned",
+        "count": 511
+      },
+      {
+        "type": "checkmated",
+        "count": 338
+      },
+      {
+        "type": "timeout",
+        "count": 266
+      },
+      {
+        "type": "repetition",
+        "count": 78
+      },
+      {
+        "type": "timevsinsufficient",
+        "count": 49
+      },
+      {
+        "type": "insufficient",
+        "count": 32
+      },
+      {
+        "type": "stalemate",
+        "count": 25
+      },
+      {
+        "type": "agreed",
+        "count": 15
+      },
+      {
+        "type": "abandoned",
+        "count": 3
+      },
+      {
+        "type": "50move|50move",
+        "count": 2
+      }
+    ]
+  },
+  "highlights": {
+    "peakRating": {
+      "rating": 2100,
+      "timeClass": "rapid",
+      "endTime": 1760018173,
+      "url": "https://www.chess.com/game/live/144088755078",
+      "fen": "1k5r/p1p5/1p6/4P3/3P1p2/P1P1R1bq/4Q3/6RK w - - 0 38",
+      "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense-Closed-2...d4-3.Nce2-e5"
+    },
+    "biggestUpsetWin": {
+      "opponentUsername": "maks_ISPB",
+      "opponentRating": 2525,
+      "yourRating": 1784,
+      "diff": 741,
+      "timeClass": "blitz",
+      "endTime": 1761750029,
+      "url": "https://www.chess.com/game/live/144876215128",
+      "fen": "8/8/8/2K1Q3/2B5/8/5k2/8 b - - 6 61",
+      "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-3...d5"
+    },
+    "topStrongestWins": [
+      {
+        "opponentUsername": "maks_ISPB",
+        "opponentRating": 2525,
+        "yourRating": 1784,
+        "diff": 741,
+        "timeClass": "blitz",
+        "endTime": 1761750029,
+        "url": "https://www.chess.com/game/live/144876215128",
+        "fen": "8/8/8/2K1Q3/2B5/8/5k2/8 b - - 6 61",
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-3...d5"
+      },
+      {
+        "opponentUsername": "Helinpelin",
+        "opponentRating": 2258,
+        "yourRating": 2049,
+        "diff": 209,
+        "timeClass": "rapid",
+        "endTime": 1758261465,
+        "url": "https://www.chess.com/game/live/143295771140",
+        "fen": "5k2/1R4R1/5rNp/3p4/3P4/7P/r5P1/6K1 b - - 4 35",
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack-4.d4-exd4-5.e5-Nd5"
+      },
+      {
+        "opponentUsername": "kaicho4267",
+        "opponentRating": 2183,
+        "yourRating": 2071,
+        "diff": 112,
+        "timeClass": "rapid",
+        "endTime": 1759645432,
+        "url": "https://www.chess.com/game/live/143918956348",
+        "fen": "8/3k1K2/4pP2/1p1pP1P1/1p1P4/1P6/P7/8 b - - 0 42",
+        "ecoUrl": "https://www.chess.com/openings/Alekhines-Defense-Modern-Larsen-Variation"
+      },
+      {
+        "opponentUsername": "AsiaHunter",
+        "opponentRating": 2158,
+        "yourRating": 2066,
+        "diff": 92,
+        "timeClass": "rapid",
+        "endTime": 1758276631,
+        "url": "https://www.chess.com/game/live/143301959556",
+        "fen": "8/3k3Q/6R1/8/8/P3N1B1/5P2/6K1 b - - 6 69",
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense-Mieses-Kotrc-Variation-3.Nc3"
+      },
+      {
+        "opponentUsername": "Frangklyn2002",
+        "opponentRating": 2140,
+        "yourRating": 2096,
+        "diff": 44,
+        "timeClass": "rapid",
+        "endTime": 1759748306,
+        "url": "https://www.chess.com/game/live/143963884002",
+        "fen": "r7/1bB5/p1q2nQk/1p4p1/3b4/3B3P/PP3PP1/R5K1 b - - 0 28",
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack-4.d4"
+      },
+      {
+        "opponentUsername": "ammomoh",
+        "opponentRating": 2133,
+        "yourRating": 2088,
+        "diff": 45,
+        "timeClass": "rapid",
+        "endTime": 1760699064,
+        "url": "https://www.chess.com/game/live/144395531232",
+        "fen": "1r3rk1/pPp2ppp/2Q3b1/3P4/2P1n1P1/2P2K1P/P3Nq2/R1B2B1R w - - 3 18",
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense-Modern-Portuguese-Variation-4.f3-Bf5"
+      },
+      {
+        "opponentUsername": "Trezegeut",
+        "opponentRating": 2132,
+        "yourRating": 2083,
+        "diff": 49,
+        "timeClass": "rapid",
+        "endTime": 1759907240,
+        "url": "https://www.chess.com/game/live/144037336848",
+        "fen": "4rk2/6p1/6R1/7P/3BK1P1/1B2P3/2P5/5q2 w - - 9 61",
+        "ecoUrl": "https://www.chess.com/openings/Nimzowitsch-Larsen-Attack-Modern-Variation-2.Bb2-Nc6-3.e3-a6"
+      },
+      {
+        "opponentUsername": "maxISPB",
+        "opponentRating": 2121,
+        "yourRating": 1415,
+        "diff": 706,
+        "timeClass": "blitz",
+        "endTime": 1740476920,
+        "url": "https://www.chess.com/game/live/134215738737",
+        "fen": "8/2k5/4P3/pP1K2p1/P7/6P1/8/8 b - - 0 47",
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Two-Knights-Attack"
+      },
+      {
+        "opponentUsername": "Radhamaapps",
+        "opponentRating": 2103,
+        "yourRating": 2049,
+        "diff": 54,
+        "timeClass": "rapid",
+        "endTime": 1756630623,
+        "url": "https://www.chess.com/game/live/142548619618",
+        "fen": "8/p4p1k/1p4pp/2P4b/4qP1Q/1R2B2P/P4K2/3r4 w - - 2 38",
+        "ecoUrl": "https://www.chess.com/openings/English-Opening-Carls-Bremen-Reversed-Dragon-Variation-4.cxd5-Nxd5-5.Bg2-Nxc3-6.bxc3"
+      },
+      {
+        "opponentUsername": "maxISPB",
+        "opponentRating": 2101,
+        "yourRating": 1406,
+        "diff": 695,
+        "timeClass": "blitz",
+        "endTime": 1739542069,
+        "url": "https://www.chess.com/game/live/133280939339",
+        "fen": "1q3r1k/2R3Q1/p2P1p2/4P1p1/8/8/Pr3PPP/4R1K1 b - - 0 26",
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Two-Knights-Attack"
+      }
+    ]
+  },
+  "accuracy": {
+    "gamesWithAccuracy": 890,
+    "avgAccuracy": 79.68619101123592,
+    "maxAccuracy": 100,
+    "histogram": [
+      {
+        "binStart": 0,
+        "binEnd": 5,
+        "games": 0
+      },
+      {
+        "binStart": 5,
+        "binEnd": 10,
+        "games": 0
+      },
+      {
+        "binStart": 10,
+        "binEnd": 15,
+        "games": 0
+      },
+      {
+        "binStart": 15,
+        "binEnd": 20,
+        "games": 0
+      },
+      {
+        "binStart": 20,
+        "binEnd": 25,
+        "games": 0
+      },
+      {
+        "binStart": 25,
+        "binEnd": 30,
+        "games": 0
+      },
+      {
+        "binStart": 30,
+        "binEnd": 35,
+        "games": 0
+      },
+      {
+        "binStart": 35,
+        "binEnd": 40,
+        "games": 0
+      },
+      {
+        "binStart": 40,
+        "binEnd": 45,
+        "games": 0
+      },
+      {
+        "binStart": 45,
+        "binEnd": 50,
+        "games": 2
+      },
+      {
+        "binStart": 50,
+        "binEnd": 55,
+        "games": 4
+      },
+      {
+        "binStart": 55,
+        "binEnd": 60,
+        "games": 13
+      },
+      {
+        "binStart": 60,
+        "binEnd": 65,
+        "games": 40
+      },
+      {
+        "binStart": 65,
+        "binEnd": 70,
+        "games": 69
+      },
+      {
+        "binStart": 70,
+        "binEnd": 75,
+        "games": 122
+      },
+      {
+        "binStart": 75,
+        "binEnd": 80,
+        "games": 179
+      },
+      {
+        "binStart": 80,
+        "binEnd": 85,
+        "games": 202
+      },
+      {
+        "binStart": 85,
+        "binEnd": 90,
+        "games": 158
+      },
+      {
+        "binStart": 90,
+        "binEnd": 95,
+        "games": 72
+      },
+      {
+        "binStart": 95,
+        "binEnd": 100,
+        "games": 24
+      },
+      {
+        "binStart": 100,
+        "binEnd": 100,
+        "games": 5
+      }
+    ],
+    "bestAccuracyWin": {
+      "accuracy": 100,
+      "timeClass": "rapid",
+      "endTime": 1745141056,
+      "url": "https://www.chess.com/game/live/137583109396",
+      "fen": "N1b2b1r/p1k1nNpp/1q1p4/1B6/4n3/2P5/PP3PPP/RNBQK2R b KQ - 0 11",
+      "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack-4.d4-Nxe4-5.d5-Ne7-6.Nxe5",
+      "opponentUsername": "Benji23417",
+      "opponentRating": 1830,
+      "yourColor": "white"
+    }
+  },
+  "openings": {
+    "topByCountOverall": [
+      {
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense",
+        "count": 105
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening",
+        "count": 76
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Exchange-Variation-3...cxd5-4.Nf3-Nc6",
+        "count": 56
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense",
+        "count": 56
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Philidor-Defense",
+        "count": 42
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-Kings-Knight-Variation",
+        "count": 32
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Advance-Botvinnik-Carls-Defense-4.c3-Nc6",
+        "count": 29
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-3...d6-4.d4",
+        "count": 28
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Advance-Botvinnik-Carls-Defense-4.c3-Nc6-5.Nf3-Bg4",
+        "count": 27
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack-4.d4-exd4-5.e5",
+        "count": 26
+      }
+    ],
+    "topByCountWhite": [
+      {
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense",
+        "count": 90
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening",
+        "count": 76
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Philidor-Defense",
+        "count": 42
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Kings-Pawn-Opening-Kings-Knight-Variation",
+        "count": 32
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-3...d6-4.d4",
+        "count": 28
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening-Jaenisch-Counterattack-4.d4-exd4-5.e5",
+        "count": 26
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Sicilian-Defense-Smith-Morra-Gambit-Accepted-4.Nxc3",
+        "count": 23
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Sicilian-Defense-Smith-Morra-Gambit-Accepted-4.Nxc3-Nc6-5.Nf3",
+        "count": 18
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/French-Defense-Steiner-Orthoschnapp-Gambit",
+        "count": 16
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense-Mieses-Kotrc-Main-Line",
+        "count": 16
+      }
+    ],
+    "topByCountBlack": [
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Exchange-Variation-3...cxd5-4.Nf3-Nc6",
+        "count": 56
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense",
+        "count": 55
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Advance-Botvinnik-Carls-Defense-4.c3-Nc6",
+        "count": 29
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Advance-Botvinnik-Carls-Defense-4.c3-Nc6-5.Nf3-Bg4",
+        "count": 27
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-2.Nc3-d5",
+        "count": 24
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Exchange-Variation-3...cxd5",
+        "count": 24
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense-Modern-Icelandic-Palme-Gambit-4.dxe6-Bxe6",
+        "count": 24
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Main-Line-4...Nf6",
+        "count": 22
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Advance-Botvinnik-Carls-Defense-4.Nf3-Bg4",
+        "count": 21
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-2.f4-d5-3.e5",
+        "count": 16
+      }
+    ],
+    "top5OverallHistogram": [
+      {
+        "ecoUrl": "https://www.chess.com/openings/Scandinavian-Defense",
+        "games": 105
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Ponziani-Opening",
+        "games": 76
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Exchange-Variation-3...cxd5-4.Nf3-Nc6",
+        "games": 56
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense",
+        "games": 56
+      },
+      {
+        "ecoUrl": "https://www.chess.com/openings/Philidor-Defense",
+        "games": 42
+      }
+    ],
+    "bestByWinRate": {
+      "ecoUrl": "https://www.chess.com/openings/Caro-Kann-Defense-Two-Knights-Attack-3...dxe4-4.Nxe4-Bg4",
+      "games": 10,
+      "winRate": 0.8,
+      "avgOpponentRating": 1636
+    }
+  }
+}
