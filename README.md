@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+# Chess Wrapped
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live demo: [maxime-antoine-dev.github.io/chess-wrapped](https://maxime-antoine-dev.github.io/chess-wrapped/)** — use ← → to navigate.
 
-Currently, two official plugins are available:
+A "Spotify Wrapped" for Chess.com players: a whole year of games turned into a story of
+~30 animated slides — how much you played, when, in which time controls, how it went,
+your rating peaks, your clutch wins, your accuracy and your signature openings.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The demo plays my own 2025 season (`maxime_chess_fr`): 2,534 games over 201 active days.
 
-## React Compiler
+## How it works
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+Chess.com public API ──► stats pipeline ──► WrappedResult ──► deck builder ──► slide engine
+ (one request per month)   (src/lib)          (typed JSON)     (src/wrapped)    (src/wrapped-ui)
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- **Stats pipeline** (`src/lib/wrapped.ts`) — fetches a player's monthly game archives from the
+  public [Chess.com API](https://www.chess.com/news/view/published-data-api) and folds every game
+  into an accumulator: volume and streaks, time controls, hour/weekday habits, results by colour,
+  game endings, rating journey, upsets, accuracy and openings. Games are processed in batches that
+  yield to the UI thread, so a year of several thousand games never freezes the page.
+- **Deck builder** (`src/wrapped/buildDeck.ts`) — turns the stats into a declarative deck: a list of
+  typed slides (`content`, `transition`) carrying text, stat cards, chips and visuals.
+- **Slide engine** (`src/wrapped-ui/`) — renders any deck: 16:9 on desktop, 9:16 on mobile, keyboard
+  navigation, and hand-written SVG charts (bar + sparkline, donut, histograms, chessboard) with no
+  charting library.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+React 19 · TypeScript · Vite. No runtime dependency besides React.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Run locally
+
+```bash
+npm ci
+npm run dev
 ```
+
+## Status
+
+The slide engine and the stats pipeline are done; the demo page (`src/pages/Lab.tsx`) renders a
+pre-computed season. Next step: a username form that runs the pipeline live in the browser.
