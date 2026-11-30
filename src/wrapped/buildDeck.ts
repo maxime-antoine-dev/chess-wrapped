@@ -14,10 +14,6 @@ function pct01ToPercent1(x: number | null | undefined) {
   return v * 100;
 }
 
-function secondsToHours(sec: number) {
-  return sec / 3600;
-}
-
 function topBy<T>(arr: T[], score: (x: T) => number): T | null {
   let best: T | null = null;
   let bestS = -Infinity;
@@ -81,7 +77,6 @@ export function buildDeck(raw: WrappedResult): WrappedDeck {
 
   const analyzed = accuracy.gamesWithAccuracy;
   const accAvg = accuracy.avgAccuracy ?? 0;
-  const accMax = accuracy.maxAccuracy ?? 0;
   const accHist = accuracy.histogram.map((b) => ({
     label: `${b.binStart}-${b.binEnd}`,
     value: b.games,
